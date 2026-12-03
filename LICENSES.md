@@ -7,3 +7,7 @@
 | Photography / stock images | None used | n/a | n/a |
 | Project images | None yet | Get written client permission before showing any client work | n/a |
 | Social share image and schema logo (assets/og-image.png, logo-512.png, logo-mark.webp) | Made from the supplied logo | Same rights as the logo | **To confirm** |
+
+
+## Page header photos (assets/hero-city.jpg, assets/hero-full.jpg)
+Cropped from the city-at-dusk image taken from the design canvas. Confirm you hold the rights/licence before launch.

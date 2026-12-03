@@ -56,3 +56,9 @@ Set `gaId` at the top of `assets/site.js`. A consent bar then appears and analyt
 
 ## Needs a live Vercel deployment to confirm
 Real HTTP 200s and clean-URL redirects on Vercel; security headers on the deployed domain; `/api/contact` with real Resend credentials (both forms); `https://www.cascadeventures.ca` DNS and canonical match; `/sitemap.xml` and `/robots.txt` at the real domain, then submit in Search Console; Open Graph preview in a social debugger; Lighthouse / PageSpeed and real-user Core Web Vitals; Google rich-results test for the structured data.
+
+## Hero video or photo
+Drop your own footage into `assets/` and run `node scripts/build-pages.mjs && node scripts/update-csp.mjs`:
+- Video: `hero.mp4` (H.264) and/or `hero.webm`, muted, ~720x900 portrait or similar, under ~3 MB, 8-15 s loop. Optional poster: `hero.jpg` or `hero.webp`.
+- Photo only: `hero.jpg` or `hero.webp` (about 900x1100). Set the alt text with `HERO_ALT="description" node scripts/build-pages.mjs`.
+Without these files the animated waterfall graphic is shown. Use footage you own or are licensed to use. With reduced motion on, the video does not autoplay.
